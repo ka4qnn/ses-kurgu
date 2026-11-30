@@ -1,0 +1,1 @@
+{"from": "cbd2d81a30843b234ba5eacd50f66dfd24b3ac75f49e6de3b7d1eb479f1d89b1", "to": "c7aac8f3db15a228e1702a8c6132230f43a72a2ecbf88c01b5da6e95cf14696d", "ops": [[1481, 1481, ["        self.auph_state.setTextFormat(Qt.PlainText)\n"]], [1794, 1794, ["        self.auph_set_state.setTextFormat(Qt.PlainText)\n"]]]}

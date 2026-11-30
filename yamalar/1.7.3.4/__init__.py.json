@@ -1,0 +1,1 @@
+{"from": "8bd220926c4761a58deeada29f22e5acac8f6f1142dcd1a99f6864ce5da3746b", "to": "269a021768038ecc08f030c59c262294afb47d12f4bbf27fbf8abdf2fde3b90f", "ops": [[4, 5, ["__version__ = \"1.7.3.4\"\n"]], [13, 13, ["        \"Auphonic sunucusu geçici hata verirse (ör. 502) uygulama bekleyip kendisi yeniden deniyor; hata mesajları kısa ve anlaşılır.\",\n"]]]}
