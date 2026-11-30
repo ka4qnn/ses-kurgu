@@ -1,18 +1,19 @@
 {
-  "version": "1.7.3.3",
-  "commit": "16be959bcdbbf44b88f200463e40a7b3b2943bf6",
+  "version": "1.7.3.4",
+  "commit": "74f0b8e7352892bd596c9f3c935d195dc40c5a0b",
   "notes": [
     "Auphonic'ten gelecek dosyanın türünü seçebilirsin: WAV (kayıpsız, önerilen) ya da MP3 (daha küçük). Ayarlar > Auphonic bağlantısı > Dosya türü.",
     "Auphonic düzeltmesi: adında boşluk olan kayıtlar indirilemiyordu. Auphonic'te bitmiş bir temizlik varsa kredi harcamadan oradan indirilir; yarıda kalan indirme kaldığı yerden devam eder.",
     "Auphonic indirmesindeki 400 hatası giderildi.",
     "Özel tempo değerleri girildiği anda kaydediliyor; sayfa değişince ya da önizleme sırasında sıfırlanmıyor. Detaylı analiz Özel ayarları değiştirmiyor.",
-    "Görünüm biraz sadeleşti: parıltılar ve yıldız simgeleri kalktı, düğmeler düz mor, yazılar bir tık ince."
+    "Görünüm biraz sadeleşti: parıltılar ve yıldız simgeleri kalktı, düğmeler düz mor, yazılar bir tık ince.",
+    "Auphonic sunucusu geçici hata verirse (ör. 502) uygulama bekleyip kendisi yeniden deniyor; hata mesajları kısa ve anlaşılır."
   ],
   "files": {
-    "seskurgu/gui.py": "cbd2d81a30843b234ba5eacd50f66dfd24b3ac75f49e6de3b7d1eb479f1d89b1",
-    "seskurgu/__init__.py": "8bd220926c4761a58deeada29f22e5acac8f6f1142dcd1a99f6864ce5da3746b",
+    "seskurgu/gui.py": "c7aac8f3db15a228e1702a8c6132230f43a72a2ecbf88c01b5da6e95cf14696d",
+    "seskurgu/__init__.py": "269a021768038ecc08f030c59c262294afb47d12f4bbf27fbf8abdf2fde3b90f",
     "seskurgu/updater.py": "1caf28b67af21012ec7062fba83c4bbea5f4568409c148bee0afc0186262411e",
-    "seskurgu/auphonic.py": "03941a8a3fd45a0044833ed1803e7a5671e67702e60ad39c842e96cbb4a950b2"
+    "seskurgu/auphonic.py": "ef37c89f865fa0466f28b1a1b28112906da64a8c74d0a5c468d88fd0a1ee1908"
   },
   "patches": {
     "seskurgu/gui.py": [
@@ -65,6 +66,11 @@
         "from": "4970fa35018e07d9089a5ae44c4c9ad674999aabe20aafcbf2fb7ecc405f1cac",
         "to": "cbd2d81a30843b234ba5eacd50f66dfd24b3ac75f49e6de3b7d1eb479f1d89b1",
         "url": "yamalar/1.7.3.3/gui.py.json"
+      },
+      {
+        "from": "cbd2d81a30843b234ba5eacd50f66dfd24b3ac75f49e6de3b7d1eb479f1d89b1",
+        "to": "c7aac8f3db15a228e1702a8c6132230f43a72a2ecbf88c01b5da6e95cf14696d",
+        "url": "yamalar/1.7.3.4/gui.py.json"
       }
     ],
     "seskurgu/__init__.py": [
@@ -127,6 +133,11 @@
         "from": "22a97cd93c972ecf36f98f6056822a10ec6544618d811ddbca11879b76a5c743",
         "to": "8bd220926c4761a58deeada29f22e5acac8f6f1142dcd1a99f6864ce5da3746b",
         "url": "yamalar/1.7.3.3/__init__.py.json"
+      },
+      {
+        "from": "8bd220926c4761a58deeada29f22e5acac8f6f1142dcd1a99f6864ce5da3746b",
+        "to": "269a021768038ecc08f030c59c262294afb47d12f4bbf27fbf8abdf2fde3b90f",
+        "url": "yamalar/1.7.3.4/__init__.py.json"
       }
     ],
     "seskurgu/updater.py": [
@@ -151,6 +162,11 @@
         "from": "75ab65701473f8e777564a6ef2c7d0e3765056816ff4b75087f561a1ffb5837f",
         "to": "03941a8a3fd45a0044833ed1803e7a5671e67702e60ad39c842e96cbb4a950b2",
         "url": "yamalar/1.7.3.1/auphonic.py.json"
+      },
+      {
+        "from": "03941a8a3fd45a0044833ed1803e7a5671e67702e60ad39c842e96cbb4a950b2",
+        "to": "ef37c89f865fa0466f28b1a1b28112906da64a8c74d0a5c468d88fd0a1ee1908",
+        "url": "yamalar/1.7.3.4/auphonic.py.json"
       }
     ]
   }
