@@ -1,14 +1,15 @@
 {
-  "version": "1.7.3.1",
-  "commit": "74cacba646f480a210734bbf550454510333d22a",
+  "version": "1.7.3.2",
+  "commit": "1796af1b00ad50cec0d52c13b74c18463175388c",
   "notes": [
     "Auphonic'ten gelecek dosyanın türünü seçebilirsin: WAV (kayıpsız, önerilen) ya da MP3 (daha küçük). Ayarlar > Auphonic bağlantısı > Dosya türü.",
     "Auphonic düzeltmesi: adında boşluk olan kayıtlar indirilemiyordu. Auphonic'te bitmiş bir temizlik varsa kredi harcamadan oradan indirilir; yarıda kalan indirme kaldığı yerden devam eder.",
-    "Auphonic indirmesindeki 400 hatası giderildi."
+    "Auphonic indirmesindeki 400 hatası giderildi.",
+    "Özel tempo değerleri girildiği anda kaydediliyor; sayfa değişince ya da önizleme sırasında sıfırlanmıyor. Detaylı analiz Özel ayarları değiştirmiyor."
   ],
   "files": {
-    "seskurgu/gui.py": "4854ac697d61737c63770818bc32f631bab9e754381caffd75ba7091f2431bb1",
-    "seskurgu/__init__.py": "9324bd2bc16f81a736b75657f4bcaf2a6b6cdaf9d79975e7f1acd8b51c473d8b",
+    "seskurgu/gui.py": "4970fa35018e07d9089a5ae44c4c9ad674999aabe20aafcbf2fb7ecc405f1cac",
+    "seskurgu/__init__.py": "22a97cd93c972ecf36f98f6056822a10ec6544618d811ddbca11879b76a5c743",
     "seskurgu/updater.py": "1caf28b67af21012ec7062fba83c4bbea5f4568409c148bee0afc0186262411e",
     "seskurgu/auphonic.py": "03941a8a3fd45a0044833ed1803e7a5671e67702e60ad39c842e96cbb4a950b2"
   },
@@ -53,6 +54,11 @@
         "from": "11b3aa5c7e67c34a41b12054eea9cf4729205e11226e8062d1924ceb4d9612ce",
         "to": "4854ac697d61737c63770818bc32f631bab9e754381caffd75ba7091f2431bb1",
         "url": "yamalar/1.7.3/gui.py.json"
+      },
+      {
+        "from": "4854ac697d61737c63770818bc32f631bab9e754381caffd75ba7091f2431bb1",
+        "to": "4970fa35018e07d9089a5ae44c4c9ad674999aabe20aafcbf2fb7ecc405f1cac",
+        "url": "yamalar/1.7.3.2/gui.py.json"
       }
     ],
     "seskurgu/__init__.py": [
@@ -105,6 +111,11 @@
         "from": "18333a660d7c37e0a948ffa40e60912cf46118846eaead8fd2b041cdc296df8f",
         "to": "9324bd2bc16f81a736b75657f4bcaf2a6b6cdaf9d79975e7f1acd8b51c473d8b",
         "url": "yamalar/1.7.3.1/__init__.py.json"
+      },
+      {
+        "from": "9324bd2bc16f81a736b75657f4bcaf2a6b6cdaf9d79975e7f1acd8b51c473d8b",
+        "to": "22a97cd93c972ecf36f98f6056822a10ec6544618d811ddbca11879b76a5c743",
+        "url": "yamalar/1.7.3.2/__init__.py.json"
       }
     ],
     "seskurgu/updater.py": [
