@@ -1,15 +1,16 @@
 {
-  "version": "1.7.3.2",
-  "commit": "1796af1b00ad50cec0d52c13b74c18463175388c",
+  "version": "1.7.3.3",
+  "commit": "16be959bcdbbf44b88f200463e40a7b3b2943bf6",
   "notes": [
     "Auphonic'ten gelecek dosyanın türünü seçebilirsin: WAV (kayıpsız, önerilen) ya da MP3 (daha küçük). Ayarlar > Auphonic bağlantısı > Dosya türü.",
     "Auphonic düzeltmesi: adında boşluk olan kayıtlar indirilemiyordu. Auphonic'te bitmiş bir temizlik varsa kredi harcamadan oradan indirilir; yarıda kalan indirme kaldığı yerden devam eder.",
     "Auphonic indirmesindeki 400 hatası giderildi.",
-    "Özel tempo değerleri girildiği anda kaydediliyor; sayfa değişince ya da önizleme sırasında sıfırlanmıyor. Detaylı analiz Özel ayarları değiştirmiyor."
+    "Özel tempo değerleri girildiği anda kaydediliyor; sayfa değişince ya da önizleme sırasında sıfırlanmıyor. Detaylı analiz Özel ayarları değiştirmiyor.",
+    "Görünüm biraz sadeleşti: parıltılar ve yıldız simgeleri kalktı, düğmeler düz mor, yazılar bir tık ince."
   ],
   "files": {
-    "seskurgu/gui.py": "4970fa35018e07d9089a5ae44c4c9ad674999aabe20aafcbf2fb7ecc405f1cac",
-    "seskurgu/__init__.py": "22a97cd93c972ecf36f98f6056822a10ec6544618d811ddbca11879b76a5c743",
+    "seskurgu/gui.py": "cbd2d81a30843b234ba5eacd50f66dfd24b3ac75f49e6de3b7d1eb479f1d89b1",
+    "seskurgu/__init__.py": "8bd220926c4761a58deeada29f22e5acac8f6f1142dcd1a99f6864ce5da3746b",
     "seskurgu/updater.py": "1caf28b67af21012ec7062fba83c4bbea5f4568409c148bee0afc0186262411e",
     "seskurgu/auphonic.py": "03941a8a3fd45a0044833ed1803e7a5671e67702e60ad39c842e96cbb4a950b2"
   },
@@ -59,6 +60,11 @@
         "from": "4854ac697d61737c63770818bc32f631bab9e754381caffd75ba7091f2431bb1",
         "to": "4970fa35018e07d9089a5ae44c4c9ad674999aabe20aafcbf2fb7ecc405f1cac",
         "url": "yamalar/1.7.3.2/gui.py.json"
+      },
+      {
+        "from": "4970fa35018e07d9089a5ae44c4c9ad674999aabe20aafcbf2fb7ecc405f1cac",
+        "to": "cbd2d81a30843b234ba5eacd50f66dfd24b3ac75f49e6de3b7d1eb479f1d89b1",
+        "url": "yamalar/1.7.3.3/gui.py.json"
       }
     ],
     "seskurgu/__init__.py": [
@@ -116,6 +122,11 @@
         "from": "9324bd2bc16f81a736b75657f4bcaf2a6b6cdaf9d79975e7f1acd8b51c473d8b",
         "to": "22a97cd93c972ecf36f98f6056822a10ec6544618d811ddbca11879b76a5c743",
         "url": "yamalar/1.7.3.2/__init__.py.json"
+      },
+      {
+        "from": "22a97cd93c972ecf36f98f6056822a10ec6544618d811ddbca11879b76a5c743",
+        "to": "8bd220926c4761a58deeada29f22e5acac8f6f1142dcd1a99f6864ce5da3746b",
+        "url": "yamalar/1.7.3.3/__init__.py.json"
       }
     ],
     "seskurgu/updater.py": [
