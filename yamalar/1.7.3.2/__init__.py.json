@@ -1,0 +1,1 @@
+{"from": "9324bd2bc16f81a736b75657f4bcaf2a6b6cdaf9d79975e7f1acd8b51c473d8b", "to": "22a97cd93c972ecf36f98f6056822a10ec6544618d811ddbca11879b76a5c743", "ops": [[4, 5, ["__version__ = \"1.7.3.2\"\n"]], [11, 11, ["        \"Özel tempo değerleri girildiği anda kaydediliyor; sayfa değişince ya da önizleme sırasında sıfırlanmıyor. Detaylı analiz Özel ayarları değiştirmiyor.\",\n"]]]}
